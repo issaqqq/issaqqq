@@ -11,10 +11,10 @@
 
 ```javascript
 const about = {
-  code: [Python, JavaScript, Cpp],
-  frameworks: [ExpressJS, React, Angular],
+  code: [Python, Cpp, JavaScript, TypeScript],
+  frameworks: [ExpressJS, React, NextJS],
   infrastructure: [Git, GitHub, Docker],
-  interests: [GenAI, ReinforcementLearning]
+  interests: [MachineLearning, NeutralNetwork]
 }
 ```
 
